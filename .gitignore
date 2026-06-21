@@ -1,1 +1,13 @@
-venv
+# Python caches
+__pycache__/
+*.pyc
+
+# Heavy Video and Image Assets
+assets/*.mp4
+assets/*.avi
+assets/*.jpg
+assets/*.png
+
+# IDE configs
+.vscode/
+.idea/
